@@ -29,7 +29,7 @@ CREATE TABLE IF NOT EXISTS artists_albums (
 CREATE TABLE IF NOT EXISTS tracks (
 	id SERIAL PRIMARY KEY,
 	name VARCHAR(120) NOT NULL,
-	lenght FLOAT NOT null,
+	lenght INTEGER NOT null,
 	albums_id INTEGER NOT NULL REFERENCES albums(id)
 );
 
@@ -45,4 +45,3 @@ CREATE TABLE IF NOT EXISTS collection_tracks (
 	CONSTRAINT ct PRIMARY KEY (tracks_id, collection_id)
 );
 
-CREATE 
